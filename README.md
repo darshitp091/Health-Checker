@@ -17,7 +17,7 @@ This project is built with Python, `asyncio`, `aiohttp`, and the beautiful `rich
 
 1.  **Clone the repository:**
     ```bash
-    git clone <your-repo-url-here>
+    git clone  https://github.com/darshitp091/Health-Checker
     cd health_checker
     ```
 
